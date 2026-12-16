@@ -1,0 +1,9 @@
+{
+  "client_id": "https://f4m3dc0d3.github.io/hardy-client/client.json",
+  "client_name": "HARDY OS",
+  "redirect_uris": ["https://hardy-os.taila2d69b.ts.net/api/v1/quellen/moss/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "read"
+}
